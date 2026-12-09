@@ -144,7 +144,6 @@ export default {
 
       return handleChat(request, env);
     }
-
-    return json({ error: "Not found." }, 404);
+return env.ASSETS.fetch(request);
   }
 };
