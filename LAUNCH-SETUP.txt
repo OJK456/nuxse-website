@@ -1,0 +1,10 @@
+NUXSE PUBLIC LAUNCH CHECKLIST
+
+You still need to provide/configure these account-specific items:
+1) Real Discord invite URL in public/config.js.
+2) Final signed/unsigned installer file in public/downloads/NUXSE-BOOSTER-Setup-1.2.4.exe. The site download link is not a real installer until this file exists.
+3) OPENAI_API_KEY and a valid OPENAI_MODEL value in your hosting provider's server environment. Never place the key in public JavaScript.
+4) GitHub repository, hosting account, domain name and DNS access. These cannot be created or connected without your accounts and authorization.
+5) Review privacy.html and terms.html; starter text is not legal advice.
+
+Deploy the website folder as a Node.js web service. Build command: npm install (no external packages are required); start command: npm start. Set PORT if required by host.

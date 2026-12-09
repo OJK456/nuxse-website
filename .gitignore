@@ -1,0 +1,4 @@
+.env
+node_modules/
+public/downloads/*.exe
+.DS_Store

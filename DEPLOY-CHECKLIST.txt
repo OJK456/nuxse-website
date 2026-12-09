@@ -1,0 +1,12 @@
+NUXSE BOOSTER WEBSITE - GO LIVE CHECKLIST
+
+[ ] Set your real Discord invite in public/config.js
+[ ] Build the Windows installer and copy it to public/downloads/NUXSE-BOOSTER-Setup-1.2.4.exe
+[ ] Confirm the installer download works over HTTPS
+[ ] Set OPENAI_API_KEY as a server environment variable
+[ ] Confirm the selected OpenAI model is enabled for your API account
+[ ] Deploy to a Node.js host (not static-only hosting)
+[ ] Configure your domain and HTTPS
+[ ] Add Privacy Policy and Terms pages before collecting visitor information
+[ ] Replace support@nuxse.example with a real support address
+[ ] Test on desktop and mobile
